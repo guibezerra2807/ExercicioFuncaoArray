@@ -2,6 +2,6 @@ namespace LanchoneteCsharp
 {
     public interface Idesconto
     {
-        public decimal AplicarDesconto();
+         decimal AplicarDesconto();
     }
 }

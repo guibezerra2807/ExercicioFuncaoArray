@@ -1,0 +1,15 @@
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.AssemblyInfo.cs
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.sourcelink.json
+C:\Users\fic\Desktop\LanchoneteCsharp\bin\Debug\net10.0\LanchoneteCsharp.exe
+C:\Users\fic\Desktop\LanchoneteCsharp\bin\Debug\net10.0\LanchoneteCsharp.deps.json
+C:\Users\fic\Desktop\LanchoneteCsharp\bin\Debug\net10.0\LanchoneteCsharp.runtimeconfig.json
+C:\Users\fic\Desktop\LanchoneteCsharp\bin\Debug\net10.0\LanchoneteCsharp.dll
+C:\Users\fic\Desktop\LanchoneteCsharp\bin\Debug\net10.0\LanchoneteCsharp.pdb
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.dll
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\refint\LanchoneteCsharp.dll
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.pdb
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\LanchoneteCsharp.genruntimeconfig.cache
+C:\Users\fic\Desktop\LanchoneteCsharp\obj\Debug\net10.0\ref\LanchoneteCsharp.dll
